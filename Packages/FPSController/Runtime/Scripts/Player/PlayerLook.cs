@@ -1,14 +1,14 @@
 using Headbob;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace Player
 {
     [DisallowMultipleComponent]
-    public sealed class PlayerLook : MonoBehaviour
+    public sealed partial class PlayerLook : MonoBehaviour
     {
         [SerializeField] private Transform head;
-        private Camera _camera;
         
         [Header("Input References")]
         [SerializeField] private InputActionReference lookReference;
@@ -27,11 +27,16 @@ namespace Player
         [SerializeReference] public BaseHeadbob headbob;
         
         public bool Disabled { get; set; }
+        #if UNITY_6000_5_OR_NEWER
+        [AutoStaticsCleanup]
+        #endif
         public static PlayerLook Instance { get; private set; }
         
+        #if !UNITY_6000_5_OR_NEWER
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetInstance() => Instance = null;
-        
+        #endif        
+
         private void Awake()
         {
             if (Instance != null && Instance != this)
@@ -42,8 +47,6 @@ namespace Player
             
             Instance = this;
             
-            _camera = Camera.main;
-
             InitializeInputs();
         }
 

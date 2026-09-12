@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,7 +7,7 @@ namespace Player
 {
     [DisallowMultipleComponent]
     [RequireComponent(typeof(CharacterController))]
-    public sealed class PlayerController : MonoBehaviour
+    public sealed partial class PlayerController : MonoBehaviour
     {
         private CharacterController _charController;
 
@@ -43,11 +44,16 @@ namespace Player
         
         public float Velocity => new Vector3(_charController.velocity.x, 0f, _charController.velocity.z).sqrMagnitude;
         public bool Disabled { get; set; }
+        #if UNITY_6000_5_OR_NEWER
+        [AutoStaticsCleanup]
+        #endif
         public static PlayerController Instance { get; private set; }
         
+        #if !UNITY_6000_5_OR_NEWER
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetInstance() => Instance = null;
-        
+        #endif
+
         private void Awake()
         {
             if (Instance != null && Instance != this)
