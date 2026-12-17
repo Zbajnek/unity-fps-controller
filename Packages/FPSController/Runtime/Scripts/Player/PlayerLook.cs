@@ -1,9 +1,9 @@
-using Headbob;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Zbajnek.FPSController.Headbob;
 
-namespace Player
+namespace Zbajnek.FPSController.Player
 {
     [DisallowMultipleComponent]
     public sealed partial class PlayerLook : MonoBehaviour

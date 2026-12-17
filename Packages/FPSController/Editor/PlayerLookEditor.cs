@@ -1,9 +1,9 @@
-using Headbob;
-using Player;
 using UnityEditor;
 using UnityEngine;
+using Zbajnek.FPSController.Headbob;
+using Zbajnek.FPSController.Player;
 
-namespace Editor
+namespace Zbajnek.FPSController.Editor
 {
     [CustomEditor(typeof(PlayerLook))]
     public sealed class PlayerLookEditor : UnityEditor.Editor

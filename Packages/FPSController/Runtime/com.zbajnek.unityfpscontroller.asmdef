@@ -1,5 +1,6 @@
 {
   "name": "com.zbajnek.unityfpscontroller",
+  "rootNamespace": "Zbajnek.FPSController",
   "references": [
     "Unity.InputSystem"
   ],

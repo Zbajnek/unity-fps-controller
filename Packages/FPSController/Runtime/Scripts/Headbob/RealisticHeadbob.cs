@@ -1,9 +1,9 @@
 using System;
-using Player;
 using UnityEngine;
-using Utils;
+using Zbajnek.FPSController.Utils;
+using PlayerController = Zbajnek.FPSController.Player.PlayerController;
 
-namespace Headbob
+namespace Zbajnek.FPSController.Headbob
 {
     [Serializable]
     public sealed class RealisticHeadbob : BaseHeadbob

@@ -1,0 +1,6 @@
+{
+  "name": "com.zbajnek.unityfpscontroller.editor",
+  "rootNamespace": "Zbajnek.FPSController",
+  "references": ["com.zbajnek.unityfpscontroller"],
+  "includePlatforms": ["Editor"]
+}

@@ -3,7 +3,7 @@ using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Player
+namespace Zbajnek.FPSController.Player
 {
     [DisallowMultipleComponent]
     [RequireComponent(typeof(CharacterController))]

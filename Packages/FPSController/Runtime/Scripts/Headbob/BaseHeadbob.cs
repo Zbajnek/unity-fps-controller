@@ -1,7 +1,6 @@
 using System;
-using UnityEngine;
 
-namespace Headbob
+namespace Zbajnek.FPSController.Headbob
 {
     [Serializable]
     public abstract class BaseHeadbob

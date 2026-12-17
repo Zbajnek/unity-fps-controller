@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Utils
+namespace Zbajnek.FPSController.Utils
 {
     public static class QuaternionUtils
     {

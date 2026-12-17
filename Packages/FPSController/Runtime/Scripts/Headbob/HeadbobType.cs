@@ -1,4 +1,4 @@
-namespace Headbob
+namespace Zbajnek.FPSController.Headbob
 {
     public enum HeadbobType
     {

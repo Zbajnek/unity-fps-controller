@@ -1,7 +1,7 @@
-using Player;
 using UnityEditor;
+using Zbajnek.FPSController.Player;
 
-namespace Editor
+namespace Zbajnek.FPSController.Editor
 {
     [CustomEditor(typeof(PlayerController))]
     public sealed class PlayerControllerEditor : UnityEditor.Editor
