@@ -20,7 +20,7 @@ A simple, easy-to-setup FPS controller for Unity 3D, built on Unity's Character 
 - Clean, easy-to-use API
 
  ## Installation
- - Install via UPM git URL `https://github.com/Zbajnek/urp-fps-controller.git?path=Packages/FPSController`
+ - Install via UPM git URL `https://github.com/Zbajnek/unity-fps-controller.git?path=Packages/FPSController`
 
 ## How to setup your character
 1. Install the package
